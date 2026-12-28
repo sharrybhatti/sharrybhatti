@@ -110,7 +110,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **SafetyNexus** (at Ikonic) | AI coaching and case-mapping platform for caseworkers. Multi-tenant RAG, streamed answers with citations, and crisis screening. | Next.js, FastAPI, PostgreSQL, pgvector, Claude, AWS Bedrock |
+| [**SafetyNexus**](https://communities.wa.safeandtogethercoach.com/) (at Ikonic) | AI coaching and case-mapping platform for caseworkers. Multi-tenant RAG, streamed answers with citations, and crisis screening. | Next.js, FastAPI, PostgreSQL, pgvector, Claude, AWS Bedrock |
 | [**DeepSeek 7B for Finance**](https://huggingface.co/sharybhatti/finetuned-deepseek-finance) | Language model fine-tuned with LoRA for financial documents and balance sheet Q&A. BERTScore F1 of 0.856. | PyTorch, Hugging Face, PEFT / LoRA |
 | [**Multimodal RAG**](https://github.com/sharrybhatti/Multimodel-RAG) | Answers questions about financial documents using their text, tables and images. | LangChain, Llama 3.2, Django |
 | [**FinSight AI**](https://github.com/sharrybhatti/FinSightAI-app-) | Financial Q&A assistant using RAG, with text, table and image extraction from financial documents. | Python, LlamaIndex, FAISS, Azure OpenAI, Streamlit |
