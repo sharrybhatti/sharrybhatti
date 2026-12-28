@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=220&section=header&text=Shaharyar%20Bhatti&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=AI%20Engineer%20%C2%B7%20LLM%20Agents%20%C2%B7%20RAG%20%C2%B7%20Voice%20AI&descSize=18&descAlignY=54&animation=fadeIn" alt="Shaharyar Bhatti Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=220&section=header&text=Shaharyar%20Bhatti&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20AI%20Engineer%20%C2%B7%20LLM%20Agents%20%C2%B7%20RAG%20%C2%B7%20Voice%20AI&descSize=18&descAlignY=54&animation=fadeIn" alt="Shaharyar Bhatti Header" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=650&lines=AI+Engineer;LLM+Agents+%26+Multi-Agent+Systems;Production+RAG+with+Citations;Real-Time+Voice+AI;Let's+build+something+intelligent)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=650&lines=Full-Stack+AI+Engineer;LLM+Agents+%26+Multi-Agent+Systems;Production+RAG+with+Citations;Real-Time+Voice+AI;Let's+build+something+intelligent)](https://git.io/typing-svg)
 
 <br/>
 
@@ -17,13 +17,15 @@
 
 ## 👋 About Me
 
-**AI Engineer** with 4+ years of experience building LLM agents, RAG platforms and real-time voice AI that run in production. I work across the whole product: retrieval, prompts and evaluation, the backend, and deployment.
+**Full-Stack AI Engineer** with 4+ years of experience building LLM agents, RAG platforms and real-time voice AI that run in production. I work across the whole product: retrieval, prompts and evaluation, the backend, the frontend, and deployment.
 
 - 🤖 **LLM agents**: multi-agent workflows with LangGraph, tool calling and MCP servers
 - 🔎 **RAG**: multi-tenant retrieval, hybrid search, grounded answers with citations
 - 🎙️ **Voice AI**: phone agents with Twilio, Telnyx and the OpenAI Realtime API
 - 🧠 **Fine-tuning**: DeepSeek 7B for finance with LoRA, [published on Hugging Face](https://huggingface.co/sharybhatti)
-- ☁️ **Backend and cloud**: Python, FastAPI, PostgreSQL, Docker, AWS and Azure
+- 💻 **Full stack**: Next.js, React, NestJS, Node.js, TypeScript, Python and FastAPI
+- 👁️ **Machine learning and vision**: PyTorch, TensorFlow and OpenCV
+- ☁️ **Data and cloud**: PostgreSQL, Docker, AWS and Azure
 - 💬 Ask me about agents, RAG, voice AI or LLM evaluation
 
 ---
@@ -56,6 +58,8 @@
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![LoRA / PEFT](https://img.shields.io/badge/LoRA_%2F_PEFT-5A67D8?style=for-the-badge)
 
@@ -78,7 +82,7 @@
 <summary><b>Languages, Backend &amp; Automation</b></summary>
 <br/>
 
-[![Skills](https://skillicons.dev/icons?i=python,ts,js,nodejs,fastapi,flask,django&perline=13&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,ts,js,nodejs,nestjs,fastapi,flask,django&perline=13&theme=dark)](https://skillicons.dev)
 &nbsp;
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
@@ -163,12 +167,12 @@ I'm always open to collaborating on LLM agent, RAG and voice AI projects. Feel f
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-class AIEngineer:
+class FullStackAIEngineer:
 
     def __init__(self):
         self.name = "Shaharyar Bhatti"
-        self.role = "AI Engineer"
-        self.tech_stack = ["Python", "FastAPI", "LangGraph", "PostgreSQL", "TypeScript"]
+        self.role = "Full-Stack AI Engineer"
+        self.tech_stack = ["Python", "FastAPI", "LangGraph", "TypeScript", "Next.js", "NestJS"]
         self.cloud_platforms = ["AWS", "Azure", "Docker", "Kubernetes", "Supabase"]
         self.passions = ["LLM Agents", "RAG", "Voice AI"]
 
@@ -176,7 +180,7 @@ class AIEngineer:
         print("Hello! Thanks for visiting my profile. Let me know if you'd like to collaborate!")
 
 
-me = AIEngineer()
+me = FullStackAIEngineer()
 me.say_hi()
 ```
 
