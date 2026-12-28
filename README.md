@@ -25,7 +25,7 @@
 - 🧠 **Fine-tuning**: DeepSeek 7B for finance with LoRA, [published on Hugging Face](https://huggingface.co/sharybhatti)
 - 💻 **Full stack**: Next.js, React, NestJS, Node.js, TypeScript, Python and FastAPI
 - 👁️ **Machine learning and vision**: PyTorch, TensorFlow and OpenCV
-- ☁️ **Data and cloud**: PostgreSQL, Docker, AWS and Azure
+- ☁️ **Data and cloud**: PostgreSQL, Cassandra, Docker, AWS, Azure and GCP
 - 💬 Ask me about agents, RAG, voice AI or LLM evaluation
 
 ---
@@ -82,7 +82,7 @@
 <summary><b>Languages, Backend &amp; Automation</b></summary>
 <br/>
 
-[![Skills](https://skillicons.dev/icons?i=python,ts,js,nodejs,nestjs,fastapi,flask,django&perline=13&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,ts,js,nodejs,nestjs,fastapi,flask,django,cpp,java&perline=13&theme=dark)](https://skillicons.dev)
 &nbsp;
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
@@ -100,7 +100,7 @@
 <summary><b>Cloud, Data &amp; Infrastructure</b></summary>
 <br/>
 
-[![Skills](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,postgres,supabase,redis,nginx,linux,git,githubactions&perline=13&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,postgres,cassandra,supabase,redis,nginx,linux,git,githubactions&perline=13&theme=dark)](https://skillicons.dev)
 
 </details>
 
@@ -110,10 +110,10 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **GenAI RAG Platform** | Context-aware retrieval-augmented generation SaaS platform with vector embeddings & semantic search. | TypeScript, Node.js, Python, FastAPI, AWS, Supabase |
-| **Full-Stack AI Copilot** | Real-time interactive AI web app powered by custom LLM pipelines and responsive UI. | React, TypeScript, Node.js, Express, Tailwind, Docker |
-| **Computer Vision Suite** | Real-time object detection and visual data extraction framework using OpenCV. | Python, OpenCV, PyTorch, FastAPI |
-| **Distributed Data Store** | High-throughput data processing pipeline with scalable NoSQL storage integration. | Python, Cassandra, PostgreSQL, Docker |
+| **SafetyNexus** (at Ikonic) | AI coaching and case-mapping platform for caseworkers. Multi-tenant RAG, streamed answers with citations, and crisis screening. | Next.js, FastAPI, PostgreSQL, pgvector, Claude, AWS Bedrock |
+| [**DeepSeek 7B for Finance**](https://huggingface.co/sharybhatti/finetuned-deepseek-finance) | Language model fine-tuned with LoRA for financial documents and balance sheet Q&A. BERTScore F1 of 0.856. | PyTorch, Hugging Face, PEFT / LoRA |
+| [**Multimodal RAG**](https://github.com/sharrybhatti/Multimodel-RAG) | Answers questions about financial documents using their text, tables and images. | LangChain, Llama 3.2, Django |
+| [**FinSight AI**](https://github.com/sharrybhatti/FinSightAI-app-) | Financial Q&A assistant using RAG, with text, table and image extraction from financial documents. | Python, LlamaIndex, FAISS, Azure OpenAI, Streamlit |
 
 ---
 
@@ -173,7 +173,7 @@ class FullStackAIEngineer:
         self.name = "Shaharyar Bhatti"
         self.role = "Full-Stack AI Engineer"
         self.tech_stack = ["Python", "FastAPI", "LangGraph", "TypeScript", "Next.js", "NestJS"]
-        self.cloud_platforms = ["AWS", "Azure", "Docker", "Kubernetes", "Supabase"]
+        self.cloud_platforms = ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "Supabase"]
         self.passions = ["LLM Agents", "RAG", "Voice AI"]
 
     def say_hi(self):
